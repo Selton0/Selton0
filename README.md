@@ -10,13 +10,13 @@ Estudante de Engenharia de Software, interessado em desenvolvimento de software 
 ## Linguagens
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,ts,js,html,css" />
+  <img src="https://skillicons.dev/icons?i=java,ts,js,html,css,python" />
 </p>
 
 ## Ferramentas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,postgres,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,postgres,figma,nestjs,prisma,nodejs" />
 </p>
 
 ## Contato
