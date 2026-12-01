@@ -13,16 +13,10 @@ Estudante de Engenharia de Software, interessado em desenvolvimento de software 
   <img src="https://skillicons.dev/icons?i=java,ts,js,html,css" />
 </p>
 
-## Banco de dados
-
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres" />
-</p>
-
 ## Ferramentas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,figma,bruno,dbeaver" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,figma,bruno,dbeaver,postgres" />
 </p>
 
 ## Contato
