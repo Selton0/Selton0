@@ -19,7 +19,13 @@ Estudante de Engenharia de Software, interessado em desenvolvimento de software 
   <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,postgres,figma" />
 </p>
 
-
 ## Contato
 
-<!-- Adicionar LinkedIn e e-mail -->
+<p>
+  <a href="mailto:seltoncristovao@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/selton-cristov%C3%A3o">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+</p>
