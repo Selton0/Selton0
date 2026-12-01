@@ -22,10 +22,10 @@ Estudante de Engenharia de Software, interessado em desenvolvimento de software 
 ## Contato
 
 <p>
-  <a href="mailto:seltoncristovao@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" />
-  </a>
   <a href="https://www.linkedin.com/in/selton-cristov%C3%A3o">
     <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+  <a href="mailto:seltoncristovao@gmail.com">
+    <img src="https://skillicons.dev/icons?i=gmail" />
   </a>
 </p>
