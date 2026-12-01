@@ -15,7 +15,8 @@ Estudante de Engenharia de Software, interessado em desenvolvimento de software 
 ## Ferramentas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,postgres,nestjs,prisma,nodejs,react,dbeaver,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,postgres,nestjs,prisma,nodejs,react" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" height="48" />
 </p>
 
 ## Contato
