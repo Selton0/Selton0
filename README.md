@@ -1,4 +1,3 @@
-
 # Olá! Eu sou Selton 👋
 
 A curiosidade me leva a explorar, aprender e construir coisas novas.
@@ -16,7 +15,7 @@ Estudante de Engenharia de Software, interessado em desenvolvimento de software 
 ## Ferramentas
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,postgres,nestjs,prisma,nodejs,figma" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,docker,postgres,nestjs,prisma,nodejs,react,dbeaver,figma" />
 </p>
 
 ## Contato
